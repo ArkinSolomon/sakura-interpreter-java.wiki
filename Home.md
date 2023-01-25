@@ -1,6 +1,6 @@
 # Sakura Interpreter -- Java
 
-## Getting Started
+## Installation
 
 Before getting started with the interpreter, familiarize yourself with Sakura. View the [Sakura language documentation](https://sakura-docs.arkinsolomon.net). 
 
@@ -13,3 +13,6 @@ The Sakura interpreter supports all features of Sakura, including function overr
     <version>1.0.0</version>
 </dependency>
 ```
+
+## Getting Started
+
