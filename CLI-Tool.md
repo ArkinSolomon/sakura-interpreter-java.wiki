@@ -1,5 +1,3 @@
-# CLI Tool
-
 ## General
 
 Sakura will automatically print out the return value of the script, or nothing if the script does not return anything. It will also send print statements to `STDOUT` and error messages to `STDERR`. A customer error code thrown using `exit()` from within the script will cause the command to error with the provided error code. Note that the command requires a flag to execute.
