@@ -18,5 +18,9 @@ The Sakura interpreter supports all features of Sakura, including function overr
 
 ### Using the CLI tool
 
-The Sakura Interpreter for Java provides a tool that can be run on the command line. It can be downloaded from the [releases](https://github.com/ArkinSolomon/sakura-interpreter-java/releases/) page in the repository. Both Windows and Java tools are provided. The command line tool still requires a JVM to be present on the machine.
+The Sakura Interpreter for Java provides a tool that can be run on the command line. It can be downloaded from the [releases](https://github.com/ArkinSolomon/sakura-interpreter-java/releases/) page in the repository. Both Windows and Java tools are provided. The command line tool still requires a JVM to be present on the machine. The `bin` folder within the zip file should be placed within your path. Then use the command `ska-java` to run the interpreter. 
 
+```sh
+$ ska-java -e "return 5"
+5
+```
