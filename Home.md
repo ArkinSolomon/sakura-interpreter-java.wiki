@@ -16,3 +16,7 @@ The Sakura interpreter supports all features of Sakura, including function overr
 
 ## Getting Started
 
+### Using the CLI tool
+
+The Sakura Interpreter for Java provides a tool that can be run on the command line. It can be downloaded from the [releases](https://github.com/ArkinSolomon/sakura-interpreter-java/releases/) page in the repository. Both Windows and Java tools are provided. The command line tool still requires a JVM to be present on the machine.
+
