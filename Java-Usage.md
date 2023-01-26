@@ -7,6 +7,8 @@ SakuraInterpreter interpreter = new SakuraInterpreter();
 interpreter.executeFile(new File("myFile.ska"));
 ```
 
+## Return Values 
+
 Executing text or a file through the interpreter returns a [`Value`](https://javadoc.io/doc/net.arkinsolomon/sakurainterpreter/latest/net/arkinsolomon/sakurainterpreter/execution/Value.html). Which contains both the type and value. If the script returns nothing it will return a `Value` of type `DataType.NULL`. Values returned will need to be cast as follows:
 
 - BOOLEAN: `boolean`
@@ -27,3 +29,5 @@ if (retVal.type() == DataType.NUMBER){
     System.out.println(val);
 }
 ```
+
+## Configuration
