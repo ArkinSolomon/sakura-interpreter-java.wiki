@@ -1,5 +1,3 @@
-# Sakura Interpreter -- Java
-
 ## Installation
 
 Before getting started with the interpreter, familiarize yourself with Sakura. View the [Sakura language documentation](https://sakura-docs.arkinsolomon.net). 
