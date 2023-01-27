@@ -58,7 +58,7 @@ The interpreter will use the latest set option. If the executor is not set, it w
 
 ### Allowing/Disallowing Read or Write Access
 
-By default, full access is granted to Sakura scripts. In order to restrict access to certain files or directories, you can do so using the `allowRead()`, `disallowRead()`, `allowWrite()`, or `disallowWrite()` methods. Ensure that you consult the <insert page here> for information regarding how files are restricted. 
+By default, full access is granted to Sakura scripts. In order to restrict access to certain files or directories, you can do so using the `allowRead()`, `disallowRead()`, `allowWrite()`, or `disallowWrite()` methods. Ensure that you consult the [file restriction](https://github.com/ArkinSolomon/sakura-interpreter-java/wiki/File-Restrictions) page for information regarding how files are restricted. 
 
 ### Setting the File Root
 
