@@ -43,4 +43,4 @@ The `root` property expects a string which is the path to the file to be conside
 
 ### `allowRead` | `disallowRead` | `allowWrite` | `disallowWrite`
 
-These properties all expect arrays of strings corresponding to the [file restrictions](https://github.com/ArkinSolomon/sakura-interpreter-java/wiki/File-Restrictions) page. If not provided, it is assumed to be blank. Note that this means if no read or write permissions are changed, full access will be granted to the file system.
+These properties all expect arrays of strings corresponding to the [file restrictions](https://github.com/ArkinSolomon/sakura-interpreter-java/wiki/File-Restrictions) page. If not provided, it is assumed to be blank. Note that this means if no read or write permissions are changed, no access will be granted to the script.
