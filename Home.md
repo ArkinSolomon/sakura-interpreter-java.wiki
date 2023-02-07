@@ -8,7 +8,7 @@ The Sakura interpreter supports all features of Sakura, including function overr
 <dependency>
     <groupId>net.arkinsolomon</groupId>
     <artifactId>sakurainterpreter</artifactId>
-    <version>1.1.1</version>
+    <version>1.2.0</version>
 </dependency>
 ```
 
